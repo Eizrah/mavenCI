@@ -1,7 +1,7 @@
 package com.dclic;
 
 public class App {
-    public int ddition(int a, int b) {
+    public int addition(int a, int b) {
         return a + b;
     }
 
